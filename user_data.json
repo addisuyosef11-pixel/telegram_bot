@@ -1,0 +1,24 @@
+{
+  "6312271693": {
+    "username": "Paython_intermidiat",
+    "balance": 10.0,
+    "deposits": [
+      10.0
+    ],
+    "commission": 0.0,
+    "invited_by": null,
+    "invited_members": [
+      "1092632197"
+    ],
+    "registered": true
+  },
+  "1092632197": {
+    "username": "Tsiinu",
+    "balance": 0.0,
+    "deposits": [],
+    "commission": 0.0,
+    "invited_by": "6312271693",
+    "invited_members": [],
+    "registered": true
+  }
+}
